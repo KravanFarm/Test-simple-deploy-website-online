@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Architecture Guide</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Full Stack Architecture Guide</h1>
+            <p class="subtitle">Click on any layer to learn more about it</p>
+        </div>
+
+        <div class="layers-grid">
+            <div class="layer-card frontend" onclick="showDetails('frontend', this)">
+                <div class="layer-title">Frontend (Client-Side)</div>
+                <p>What users interact with directly</p>
+            </div>
+
+            <div class="layer-card api" onclick="showDetails('api', this)">
+                <div class="layer-title">API Layer</div>
+                <p>Communication bridge</p>
+            </div>
+
+            <div class="layer-card backend" onclick="showDetails('backend', this)">
+                <div class="layer-title">Backend (Server-Side)</div>
+                <p>Business logic and processing</p>
+            </div>
+
+            <div class="layer-card database" onclick="showDetails('database', this)">
+                <div class="layer-title">Database Layer</div>
+                <p>Data storage</p>
+            </div>
+
+            <div class="layer-card security" onclick="showDetails('security', this)">
+                <div class="layer-title">Security Layer</div>
+                <p>Protection across all layers</p>
+            </div>
+
+            <div class="layer-card deployment" onclick="showDetails('deployment', this)">
+                <div class="layer-title">Deployment & DevOps</div>
+                <p>How your app goes live</p>
+            </div>
+        </div>
+
+        <div id="frontend-details" class="details">
+            <h2>Frontend (Client-Side)</h2>
+            <div class="section">
+                <h3>Common Technologies</h3>
+                <div class="tech-tags">
+                    <span class="tag">HTML/CSS/JavaScript</span>
+                    <span class="tag">React/Vue/Angular</span>
+                    <span class="tag">Tailwind/Bootstrap</span>
+                </div>
+            </div>
+            <div class="section">
+                <h3>What Frontend Does</h3>
+                <ul class="responsibility-list">
+                    <li>Creates the user interface (buttons, forms, pages)</li>
+                    <li>Handles user interactions (clicks, typing)</li>
+                    <li>Makes the website look good and work smoothly</li>
+                    <li>Sends requests to the backend for data</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="api-details" class="details">
+            <h2>API Layer</h2>
+            <div class="section">
+                <h3>Common Technologies</h3>
+                <div class="tech-tags">
+                    <span class="tag">REST APIs</span>
+                    <span class="tag">JSON</span>
+                    <span class="tag">HTTP Methods</span>
+                </div>
+            </div>
+            <div class="section">
+                <h3>What APIs Do</h3>
+                <ul class="responsibility-list">
+                    <li>Lets frontend and backend talk to each other</li>
+                    <li>Defines "endpoints" like /api/users or /api/products</li>
+                    <li>Sends and receives data in JSON format</li>
+                    <li>Like a waiter taking orders between customer and kitchen</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="backend-details" class="details">
+            <h2>Backend (Server-Side)</h2>
+            <div class="section">
+                <h3>Common Technologies</h3>
+                <div class="tech-tags">
+                    <span class="tag">Node.js</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">Java</span>
+                    <span class="tag">PHP</span>
+                </div>
+            </div>
+            <div class="section">
+                <h3>What Backend Does</h3>
+                <ul class="responsibility-list">
+                    <li>Processes business logic (calculations, rules)</li>
+                    <li>Checks if users are logged in</li>
+                    <li>Talks to the database to save/get data</li>
+                    <li>Sends emails and notifications</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="database-details" class="details">
+            <h2>Database Layer</h2>
+            <div class="section">
+                <h3>Common Technologies</h3>
+                <div class="tech-tags">
+                    <span class="tag">PostgreSQL</span>
+                    <span class="tag">MySQL</span>
+                    <span class="tag">MongoDB</span>
+                </div>
+            </div>
+            <div class="section">
+                <h3>What Databases Do</h3>
+                <ul class="responsibility-list">
+                    <li>Stores all your data (users, posts, products)</li>
+                    <li>Organizes data in tables or collections</li>
+                    <li>Retrieves data quickly when needed</li>
+                    <li>Like a digital filing cabinet</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="security-details" class="details">
+            <h2>Security Layer</h2>
+            <div class="section">
+                <h3>Common Technologies</h3>
+                <div class="tech-tags">
+                    <span class="tag">HTTPS</span>
+                    <span class="tag">JWT Tokens</span>
+                    <span class="tag">Password Hashing</span>
+                </div>
+            </div>
+            <div class="section">
+                <h3>What Security Does</h3>
+                <ul class="responsibility-list">
+                    <li>Keeps user passwords safe (hashing)</li>
+                    <li>Verifies who users are (authentication)</li>
+                    <li>Prevents hackers from stealing data</li>
+                    <li>Protects against common attacks</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="deployment-details" class="details">
+            <h2>Deployment & DevOps</h2>
+            <div class="section">
+                <h3>Common Technologies</h3>
+                <div class="tech-tags">
+                    <span class="tag">GitHub</span>
+                    <span class="tag">Docker</span>
+                    <span class="tag">AWS/Vercel</span>
+                </div>
+            </div>
+            <div class="section">
+                <h3>What Deployment Does</h3>
+                <ul class="responsibility-list">
+                    <li>Puts your website on the internet</li>
+                    <li>Manages different versions (dev, production)</li>
+                    <li>Monitors if the site is working</li>
+                    <li>Automatically updates when you push new code</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="learning-path">
+            <h3>Your Learning Path (Step by Step)</h3>
+            <p><strong>1. HTML & CSS</strong> (You're here now!) - Build the structure and design of web pages</p>
+            <p><strong>2. JavaScript</strong> (Next step) - Make your pages interactive and dynamic</p>
+            <p><strong>3. Backend Language</strong> - Learn Node.js (uses JavaScript!) or Python</p>
+            <p><strong>4. Database Basics</strong> - Learn SQL to store and retrieve data</p>
+            <p><strong>5. Put It Together</strong> - Build a simple full stack app (like a todo list)</p>
+            <p><strong>6. Deploy It</strong> - Put your app online with GitHub Pages or Vercel</p>
+        </div>
+    </div>
+
+    <script>
+        var currentLayer = null;
+
+        function showDetails(layer, element) {
+            var allDetails = document.querySelectorAll('.details');
+            for (var i = 0; i < allDetails.length; i++) {
+                allDetails[i].classList.remove('show');
+            }
+
+            var allCards = document.querySelectorAll('.layer-card');
+            for (var j = 0; j < allCards.length; j++) {
+                allCards[j].classList.remove('active');
+            }
+
+            if (currentLayer === layer) {
+                currentLayer = null;
+                return;
+            }
+
+            var detailId = layer + '-details';
+            var detailsElement = document.getElementById(detailId);
+            detailsElement.classList.add('show');
+
+            element.classList.add('active');
+
+            currentLayer = layer;
+        }
+    </script>
+</body>
+</html>
